@@ -1,0 +1,9 @@
+node_modules/
+.env
+logs/
+tests/
+examples/
+*.log
+*.md~
+.DS_Store
+.idea/

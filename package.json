@@ -1,0 +1,21 @@
+{
+  "name": "@ryttis/logpilot",
+  "version": "1.0.0",
+  "description": "LogPilot core library — reusable log parser and database writer.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "author": "Rytis Puodziunas",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ryttis/logpilot-package.git"
+  },
+  "keywords": ["logs", "parser", "database", "analytics"],
+  "dependencies": {
+    "mysql2": "^3.15.2",
+    "dotenv": "^17.2.3"
+  }
+}
